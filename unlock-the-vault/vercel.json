@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/welcome", "destination": "/public/welcome.html" },
+    { "source": "/signup",  "destination": "/public/signup.html" }
+  ]
+}
